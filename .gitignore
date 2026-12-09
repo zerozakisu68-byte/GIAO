@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+out/
+release/
+build/
+*.tsbuildinfo
+
+# Logs & caches
+*.log
+npm-debug.log*
+.vite/
+.turbo/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+
+# Python virtualenv
+scanner/.venv/
+.venv/
+
+# Local runtime & user data
+.giao-dev-data/
+*.local
+.env
+.env.*
+
+# Generated scanner outputs / temp screenshots
+scanner/tmp/
+scanner/debug_frames/
+.ui-scratch/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated build artifacts (rebuild with npm scripts / PyInstaller)
+apps/desktop/dist-electron/
+scanner/build_dist/
+beta.rar
+
+# Local scratch: experiments, Electron userData, old patch zips
+scratch/
+
+# Bundled UI preview builds under docs (keep the scripts, screenshots and html)
+docs/ui-*-local/before.js
+docs/ui-*-local/after.js
+docs/ui-*-local/view.js
+docs/ui-*-preview/preview.js
+docs/ui-*-preview/view.js
+
+# Local-only test fixtures (real game screenshots are not shipped)
+scanner/tests/fixtures/local/

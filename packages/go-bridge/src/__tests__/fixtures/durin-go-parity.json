@@ -1,0 +1,874 @@
+{
+  "character": {
+    "key": "Durin",
+    "level": 100,
+    "ascension": 6,
+    "constellation": 6,
+    "talent": {
+      "auto": 1,
+      "skill": 10,
+      "burst": 10
+    }
+  },
+  "weapon": {
+    "key": "AthameArtis",
+    "level": 90,
+    "ascension": 6,
+    "refinement": 5,
+    "location": "",
+    "lock": false
+  },
+  "artifacts": [
+    {
+      "setKey": "ADayCarvedFromRisingWinds",
+      "rarity": 5,
+      "level": 20,
+      "slotKey": "flower",
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        },
+        {
+          "key": "def",
+          "value": 21
+        },
+        {
+          "key": "critDMG_",
+          "value": 28.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "unactivatedSubstats": [],
+      "id": "parity_0"
+    },
+    {
+      "setKey": "ADayCarvedFromRisingWinds",
+      "rarity": 5,
+      "level": 20,
+      "slotKey": "plume",
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "atk_",
+          "value": 15.7
+        },
+        {
+          "key": "critRate_",
+          "value": 7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "unactivatedSubstats": [],
+      "id": "parity_1"
+    },
+    {
+      "setKey": "ADayCarvedFromRisingWinds",
+      "rarity": 5,
+      "level": 20,
+      "slotKey": "sands",
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 20.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 9.1
+        },
+        {
+          "key": "eleMas",
+          "value": 40
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "unactivatedSubstats": [],
+      "id": "parity_2"
+    },
+    {
+      "setKey": "NightOfTheSkysUnveiling",
+      "rarity": 5,
+      "level": 20,
+      "slotKey": "goblet",
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 23.3
+        },
+        {
+          "key": "hp",
+          "value": 209
+        },
+        {
+          "key": "hp_",
+          "value": 10.5
+        },
+        {
+          "key": "critRate_",
+          "value": 9.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "unactivatedSubstats": [],
+      "id": "parity_3"
+    },
+    {
+      "setKey": "ADayCarvedFromRisingWinds",
+      "rarity": 5,
+      "level": 20,
+      "slotKey": "circlet",
+      "mainStatKey": "critDMG_",
+      "substats": [
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "critRate_",
+          "value": 8.9
+        },
+        {
+          "key": "atk",
+          "value": 37
+        },
+        {
+          "key": "def",
+          "value": 44
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "unactivatedSubstats": [],
+      "id": "parity_4"
+    }
+  ],
+  "teammates": [
+    {
+      "character": {
+        "key": "Nicole",
+        "level": 90,
+        "ascension": 6,
+        "constellation": 6,
+        "talent": {
+          "auto": 6,
+          "skill": 10,
+          "burst": 7
+        }
+      },
+      "weapon": {
+        "key": "AngelosHeptades",
+        "level": 90,
+        "ascension": 6,
+        "refinement": 5,
+        "location": "",
+        "lock": false
+      },
+      "artifacts": [
+        {
+          "setKey": "CelestialGift",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "flower",
+          "mainStatKey": "hp",
+          "substats": [
+            {
+              "key": "atk",
+              "value": 35
+            },
+            {
+              "key": "atk_",
+              "value": 15.7
+            },
+            {
+              "key": "critDMG_",
+              "value": 12.4
+            },
+            {
+              "key": "def",
+              "value": 16
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_0"
+        },
+        {
+          "setKey": "CelestialGift",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "goblet",
+          "mainStatKey": "atk_",
+          "substats": [
+            {
+              "key": "def",
+              "value": 56
+            },
+            {
+              "key": "hp_",
+              "value": 11.1
+            },
+            {
+              "key": "enerRech_",
+              "value": 5.2
+            },
+            {
+              "key": "hp",
+              "value": 538
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_1"
+        },
+        {
+          "setKey": "CelestialGift",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "sands",
+          "mainStatKey": "atk_",
+          "substats": [
+            {
+              "key": "atk",
+              "value": 76
+            },
+            {
+              "key": "def_",
+              "value": 6.6
+            },
+            {
+              "key": "enerRech_",
+              "value": 4.5
+            },
+            {
+              "key": "hp",
+              "value": 508
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_2"
+        },
+        {
+          "setKey": "CelestialGift",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "circlet",
+          "mainStatKey": "atk_",
+          "substats": [
+            {
+              "key": "hp",
+              "value": 657
+            },
+            {
+              "key": "enerRech_",
+              "value": 4.5
+            },
+            {
+              "key": "def",
+              "value": 32
+            },
+            {
+              "key": "def_",
+              "value": 11.7
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_3"
+        },
+        {
+          "setKey": "NoblesseOblige",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "plume",
+          "mainStatKey": "atk",
+          "substats": [
+            {
+              "key": "atk_",
+              "value": 25.7
+            },
+            {
+              "key": "enerRech_",
+              "value": 5.2
+            },
+            {
+              "key": "eleMas",
+              "value": 23
+            },
+            {
+              "key": "def",
+              "value": 21
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_4"
+        }
+      ]
+    },
+    {
+      "character": {
+        "key": "Xilonen",
+        "level": 100,
+        "ascension": 6,
+        "constellation": 6,
+        "talent": {
+          "auto": 6,
+          "skill": 10,
+          "burst": 10
+        }
+      },
+      "weapon": {
+        "key": "PeakPatrolSong",
+        "level": 90,
+        "ascension": 6,
+        "refinement": 5,
+        "location": "",
+        "lock": false
+      },
+      "artifacts": [
+        {
+          "setKey": "AubadeOfMorningstarAndMoon",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "sands",
+          "mainStatKey": "def_",
+          "substats": [
+            {
+              "key": "critDMG_",
+              "value": 13.2
+            },
+            {
+              "key": "eleMas",
+              "value": 19
+            },
+            {
+              "key": "critRate_",
+              "value": 7.4
+            },
+            {
+              "key": "def",
+              "value": 67
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_0"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "plume",
+          "mainStatKey": "atk",
+          "substats": [
+            {
+              "key": "critRate_",
+              "value": 5.8
+            },
+            {
+              "key": "def_",
+              "value": 20.4
+            },
+            {
+              "key": "critDMG_",
+              "value": 10.9
+            },
+            {
+              "key": "atk_",
+              "value": 9.3
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_1"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "circlet",
+          "mainStatKey": "def_",
+          "substats": [
+            {
+              "key": "atk",
+              "value": 16
+            },
+            {
+              "key": "eleMas",
+              "value": 61
+            },
+            {
+              "key": "critDMG_",
+              "value": 17.1
+            },
+            {
+              "key": "atk_",
+              "value": 4.1
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_2"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "flower",
+          "mainStatKey": "hp",
+          "substats": [
+            {
+              "key": "critDMG_",
+              "value": 12.4
+            },
+            {
+              "key": "critRate_",
+              "value": 2.7
+            },
+            {
+              "key": "def_",
+              "value": 24.8
+            },
+            {
+              "key": "atk_",
+              "value": 9.9
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_3"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "goblet",
+          "mainStatKey": "def_",
+          "substats": [
+            {
+              "key": "enerRech_",
+              "value": 14.9
+            },
+            {
+              "key": "eleMas",
+              "value": 42
+            },
+            {
+              "key": "hp",
+              "value": 209
+            },
+            {
+              "key": "def",
+              "value": 39
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_4"
+        }
+      ]
+    },
+    {
+      "character": {
+        "key": "Citlali",
+        "level": 90,
+        "ascension": 6,
+        "constellation": 6,
+        "talent": {
+          "auto": 6,
+          "skill": 10,
+          "burst": 10
+        }
+      },
+      "weapon": {
+        "key": "StarcallersWatch",
+        "level": 90,
+        "ascension": 6,
+        "refinement": 5,
+        "location": "",
+        "lock": false
+      },
+      "artifacts": [
+        {
+          "setKey": "NightOfTheSkysUnveiling",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "plume",
+          "mainStatKey": "atk",
+          "substats": [
+            {
+              "key": "enerRech_",
+              "value": 5.8
+            },
+            {
+              "key": "atk_",
+              "value": 5.8
+            },
+            {
+              "key": "critRate_",
+              "value": 7.4
+            },
+            {
+              "key": "eleMas",
+              "value": 103
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_0"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "circlet",
+          "mainStatKey": "eleMas",
+          "substats": [
+            {
+              "key": "atk",
+              "value": 27
+            },
+            {
+              "key": "atk_",
+              "value": 5.3
+            },
+            {
+              "key": "enerRech_",
+              "value": 10.4
+            },
+            {
+              "key": "critRate_",
+              "value": 11.7
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_1"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "goblet",
+          "mainStatKey": "eleMas",
+          "substats": [
+            {
+              "key": "hp",
+              "value": 418
+            },
+            {
+              "key": "atk_",
+              "value": 9.9
+            },
+            {
+              "key": "enerRech_",
+              "value": 17.5
+            },
+            {
+              "key": "atk",
+              "value": 19
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_2"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "flower",
+          "mainStatKey": "hp",
+          "substats": [
+            {
+              "key": "enerRech_",
+              "value": 6.5
+            },
+            {
+              "key": "critRate_",
+              "value": 5.4
+            },
+            {
+              "key": "eleMas",
+              "value": 82
+            },
+            {
+              "key": "def_",
+              "value": 6.6
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_3"
+        },
+        {
+          "setKey": "ScrollOfTheHeroOfCinderCity",
+          "rarity": 5,
+          "level": 20,
+          "slotKey": "sands",
+          "mainStatKey": "eleMas",
+          "substats": [
+            {
+              "key": "enerRech_",
+              "value": 12.3
+            },
+            {
+              "key": "atk_",
+              "value": 11.1
+            },
+            {
+              "key": "def_",
+              "value": 5.8
+            },
+            {
+              "key": "hp",
+              "value": 747
+            }
+          ],
+          "location": "",
+          "lock": false,
+          "unactivatedSubstats": [],
+          "id": "parity_4"
+        }
+      ]
+    }
+  ],
+  "conditionals": [
+    {
+      "src": "1",
+      "sheet": "Nicole",
+      "name": "a1GuidanceActive",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "Nicole",
+      "name": "a4NicoleGuidance",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "Nicole",
+      "name": "c4Pathfinder",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "Nicole",
+      "name": "lockHomework",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "Nicole",
+      "name": "skillGraceActive",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "AngelosHeptades",
+      "name": "shield",
+      "value": 1
+    },
+    {
+      "src": "1",
+      "sheet": "CelestialGift",
+      "name": "set4",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "burstForm",
+      "value": "dark"
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "a4Stack",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "c2AfterBurst",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "AthameArtis",
+      "name": "burstHit",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "ADayCarvedFromRisingWinds",
+      "name": "set4",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "c2Cryo",
+      "value": "cryo"
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "c1Stacks",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "c6LightBurstHit",
+      "value": 1
+    },
+    {
+      "src": "0",
+      "sheet": "Durin",
+      "name": "lockHomework",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "ScrollOfTheHeroOfCinderCity",
+      "name": "scrollChoice_crystallize_pyro",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "ScrollOfTheHeroOfCinderCity",
+      "name": "scrollNS_crystallize_pyro",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "ScrollOfTheHeroOfCinderCity",
+      "name": "react_pyro",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "ScrollOfTheHeroOfCinderCity",
+      "name": "nightsoul_pyro",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "Xilonen",
+      "name": "c4Blooming",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "Xilonen",
+      "name": "nsBlessing",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "Xilonen",
+      "name": "sourceActive",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "Xilonen",
+      "name": "nsBurst",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "PeakPatrolSong",
+      "name": "odeMaxed",
+      "value": 1
+    },
+    {
+      "src": "2",
+      "sheet": "PeakPatrolSong",
+      "name": "odeStacks",
+      "value": 2
+    },
+    {
+      "src": "3",
+      "sheet": "Citlali",
+      "name": "a1NsFreezeMelt",
+      "value": 1
+    },
+    {
+      "src": "3",
+      "sheet": "Citlali",
+      "name": "c1BladeConsume",
+      "value": 1
+    },
+    {
+      "src": "3",
+      "sheet": "Citlali",
+      "name": "c2ShieldEleMas",
+      "value": 1
+    },
+    {
+      "src": "3",
+      "sheet": "Citlali",
+      "name": "c6NsConsumed",
+      "value": 40
+    },
+    {
+      "src": "3",
+      "sheet": "StarcallersWatch",
+      "name": "shield",
+      "value": 1
+    }
+  ],
+  "enemy": {
+    "level": 100,
+    "resistance": 0.1,
+    "defRed_": 0.0,
+    "defIgn_": 0.0
+  },
+  "customBuffs": {
+    "eleMas": 120
+  },
+  "critMode": "avg",
+  "reaction": "melt",
+  "activeMember": "0"
+}

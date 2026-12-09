@@ -1,0 +1,44 @@
+{
+  "packVersion": "7.2.54",
+  "gameBetaVersion": "7.3",
+  "characters": [
+    "Danica",
+    "Anastasya"
+  ],
+  "weapons": [
+    "TorrentsOfSpring",
+    "Silverdawn",
+    "BlazingLionfang"
+  ],
+  "artifactSets": [
+    "EpochalAdvent",
+    "EmpyreanSojourn"
+  ],
+  "assets": {
+    "characters": {
+      "Danica": "UI_AvatarIcon_Danica.webp",
+      "Anastasya": "UI_AvatarIcon_Anastasya.webp"
+    },
+    "weapons": {
+      "TorrentsOfSpring": "UI_EquipIcon_Claymore_Anchor_Awaken.webp",
+      "Silverdawn": "UI_EquipIcon_Bow_Ullr_Awaken.webp",
+      "BlazingLionfang": "UI_EquipIcon_Claymore_NatlanEventVennessa_Awaken.webp"
+    },
+    "artifactSets": {
+      "EpochalAdvent": {
+        "flower": "UI_RelicIcon_15049_4.webp",
+        "plume": "UI_RelicIcon_15049_2.webp",
+        "sands": "UI_RelicIcon_15049_5.webp",
+        "goblet": "UI_RelicIcon_15049_1.webp",
+        "circlet": "UI_RelicIcon_15049_3.webp"
+      },
+      "EmpyreanSojourn": {
+        "flower": "UI_RelicIcon_15050_4.webp",
+        "plume": "UI_RelicIcon_15050_2.webp",
+        "sands": "UI_RelicIcon_15050_5.webp",
+        "goblet": "UI_RelicIcon_15050_1.webp",
+        "circlet": "UI_RelicIcon_15050_3.webp"
+      }
+    }
+  }
+}

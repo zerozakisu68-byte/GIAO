@@ -1,0 +1,8 @@
+pyproject.toml
+src/giao_scanner/__init__.py
+src/giao_scanner.egg-info/PKG-INFO
+src/giao_scanner.egg-info/SOURCES.txt
+src/giao_scanner.egg-info/dependency_links.txt
+src/giao_scanner.egg-info/entry_points.txt
+src/giao_scanner.egg-info/requires.txt
+src/giao_scanner.egg-info/top_level.txt

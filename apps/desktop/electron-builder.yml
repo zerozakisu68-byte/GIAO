@@ -1,0 +1,26 @@
+appId: org.giao.desktop
+productName: GIAO
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+extraResources:
+  - from: ../../scanner/resources
+    to: scanner/resources
+    filter:
+      - gi_dict.json
+win:
+  icon: public/app-icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true

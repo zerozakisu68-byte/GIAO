@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "useDefineForClassFields": false,
+    "noEmit": true,
+    "paths": {
+      "@giao/go-bridge": ["../../packages/go-bridge/src/index.ts"],
+      "@genshin-optimizer/common/database": ["../../vendor/genshin-optimizer/libs/common/database/src/index.ts"],
+      "@genshin-optimizer/common/util": ["../../vendor/genshin-optimizer/libs/common/util/src/index.ts"],
+      "@genshin-optimizer/pando/engine": ["../../vendor/genshin-optimizer/libs/pando/engine/src/index.ts"],
+      "@genshin-optimizer/game-opt/engine": ["../../vendor/genshin-optimizer/libs/game-opt/engine/src/index.ts"],
+      "@genshin-optimizer/game-opt/formula": ["../../vendor/genshin-optimizer/libs/game-opt/formula/src/index.ts"],
+      "@genshin-optimizer/game-opt/solver": ["../../vendor/genshin-optimizer/libs/game-opt/solver/src/index.ts"],
+      "@genshin-optimizer/game-opt/solver/worker": ["../../vendor/genshin-optimizer/libs/game-opt/solver/src/worker.ts"],
+      "@genshin-optimizer/gi/consts": ["../../vendor/genshin-optimizer/libs/gi/consts/src/index.ts"],
+      "@genshin-optimizer/gi/stats": ["../../vendor/genshin-optimizer/libs/gi/stats/src/index.ts"],
+      "@genshin-optimizer/gi/schema": ["../../vendor/genshin-optimizer/libs/gi/schema/src/index.ts"],
+      "@genshin-optimizer/gi/good": ["../../vendor/genshin-optimizer/libs/gi/good/src/index.ts"],
+      "@genshin-optimizer/gi/db": ["../../vendor/genshin-optimizer/libs/gi/db/src/index.ts"],
+      "@genshin-optimizer/gi/formula": ["../../vendor/genshin-optimizer/libs/gi/formula/src/index.ts"],
+      "@genshin-optimizer/gi/pando-solver": ["../../vendor/genshin-optimizer/libs/gi/pando-solver/src/index.ts"],
+      "@genshin-optimizer/gi/util": ["../../vendor/genshin-optimizer/libs/gi/util/src/index.ts"],
+      "@genshin-optimizer/gi/assets": ["../../vendor/genshin-optimizer/libs/gi/assets/src/index.ts"],
+      "@genshin-optimizer/gi/assets-data": ["../../vendor/genshin-optimizer/libs/gi/assets-data/src/index.ts"],
+      "@genshin-optimizer/gi/char-cards": ["../../vendor/genshin-optimizer/libs/gi/char-cards/src/index.ts"],
+      "@genshin-optimizer/gi/keymap": ["../../vendor/genshin-optimizer/libs/gi/keymap/src/index.ts"],
+      "@genshin-optimizer/gi/wr-types": ["../../vendor/genshin-optimizer/libs/gi/wr-types/src/index.ts"],
+      "@genshin-optimizer/gi/wr": ["../../vendor/genshin-optimizer/libs/gi/wr/src/index.ts"],
+      "@genshin-optimizer/gi/uidata": ["../../vendor/genshin-optimizer/libs/gi/uidata/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "electron/**/*.ts"]
+}

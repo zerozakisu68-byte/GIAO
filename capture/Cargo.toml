@@ -1,0 +1,23 @@
+[package]
+name = "giao-capture"
+version = "0.6.1"
+edition = "2024"
+
+[dependencies]
+anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "dfc03cdb5e27807a876b8d4dff17b3f67a320f5c" }
+auto-artifactarium = { git = "https://github.com/konkers/auto-artifactarium", rev = "7dafbf0af0bfece23e46382dd3f991d39a5436ac" }
+anyhow = "1"
+base64 = "0.22"
+flate2 = "1"
+futures = "0.3"
+indexmap = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time"] }
+pktmon = { version = "0.6.2", features = ["tokio"] }
+
+[build-dependencies]
+anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "dfc03cdb5e27807a876b8d4dff17b3f67a320f5c" }
+flate2 = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

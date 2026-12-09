@@ -1,0 +1,14 @@
+rapidocr>=2.0.0
+onnxruntime>=1.20.0
+opencv-python-headless>=4.10.0
+numpy>=2.0.0
+mss>=9.0.1
+Pillow>=10.4.0
+rapidfuzz>=3.9.0
+pydantic>=2.9.0
+
+[:platform_system == "Windows"]
+pywin32>=308
+
+[dev]
+pytest>=8.3.0

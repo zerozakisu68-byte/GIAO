@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.9-1",
+  "decoderRevision": "7dafbf0af0bfece23e46382dd3f991d39a5436ac",
+  "ports": [
+    22101,
+    22102
+  ]
+}

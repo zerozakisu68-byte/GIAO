@@ -1,0 +1,70 @@
+name: 问题反馈 / Bug report
+description: 计算、扫描、抓包或界面出错 / Wrong numbers, scanning, capture or UI problems
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先点 GIAO 左侧栏底部的「导出诊断包」，把生成的 zip 拖到下面的附件框里（已去掉用户名与账号标识）。
+        First click **Diagnostics** at the bottom of GIAO's left sidebar and drop the zip into the attachments box below (user name and account IDs are removed).
+  - type: input
+    id: version
+    attributes:
+      label: GIAO 版本 / Version
+      placeholder: "0.7.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出问题的功能 / Area
+      options:
+        - 伤害计算 / 面板 — Damage / stats
+        - 配装优化 / Optimizer
+        - 自动扫描 / Auto scan
+        - 截图或录屏识别 / Screenshot or video scan
+        - 抓包导入 / Packet capture
+        - GOOD 导入导出 / GOOD import or export
+        - 界面 / UI
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. 打开…
+        2. 点击…
+        3. 出现…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果与实际结果 / Expected vs actual
+      description: 计算问题请写出游戏内或你认为正确的数值 / For calculation issues, give the in-game or expected number
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 是否必现 / How often
+      options:
+        - 每次都出现 / Every time
+        - 偶尔出现 / Sometimes
+        - 只出现过一次 / Once
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: 游戏分辨率与窗口模式（扫描问题必填）/ Game resolution and window mode (scanning issues)
+      placeholder: "1920×1080 窗口化 / windowed"
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图、录屏与诊断包 / Screenshots, recordings and diagnostic zip
+      description: 请附完整截图；计算问题请附伤害面板的公式拆解截图 / Full screenshots; for calculation issues include the formula breakdown
+    validations:
+      required: true

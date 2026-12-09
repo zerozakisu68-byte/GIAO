@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: giao-scanner
+Version: 0.1.0
+Summary: Windows native bilingual (zh-CN / en) Genshin Impact artifact OCR scanner outputting GOOD v3 JSON
+Requires-Python: >=3.11
+Requires-Dist: rapidocr>=2.0.0
+Requires-Dist: onnxruntime>=1.20.0
+Requires-Dist: opencv-python-headless>=4.10.0
+Requires-Dist: numpy>=2.0.0
+Requires-Dist: mss>=9.0.1
+Requires-Dist: Pillow>=10.4.0
+Requires-Dist: pywin32>=308; platform_system == "Windows"
+Requires-Dist: rapidfuzz>=3.9.0
+Requires-Dist: pydantic>=2.9.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"

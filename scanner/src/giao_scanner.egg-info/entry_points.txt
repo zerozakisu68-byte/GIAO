@@ -1,0 +1,2 @@
+[console_scripts]
+giao-scanner = giao_scanner.cli:main

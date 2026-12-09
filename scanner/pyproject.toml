@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "giao-scanner"
+version = "0.1.0"
+description = "Windows native bilingual (zh-CN / en) Genshin Impact artifact OCR scanner outputting GOOD v3 JSON"
+requires-python = ">=3.11"
+dependencies = [
+  "rapidocr>=2.0.0",
+  "onnxruntime>=1.20.0",
+  "opencv-python-headless>=4.10.0",
+  "numpy>=2.0.0",
+  "mss>=9.0.1",
+  "Pillow>=10.4.0",
+  "pywin32>=308; platform_system == 'Windows'",
+  "rapidfuzz>=3.9.0",
+  "pydantic>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+giao-scanner = "giao_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

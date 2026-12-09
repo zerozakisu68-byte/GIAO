@@ -1,0 +1,24 @@
+{
+  "name": "giao-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24.0.0 <25.0.0"
+  },
+  "scripts": {
+    "verify:calculation": "npm --workspace @giao/go-bridge run test:contracts",
+    "export-dict": "node packages/go-bridge/scripts/export-scanner-dict.mjs",
+    "test:bridge": "npm --workspace @giao/go-bridge run test",
+    "test:desktop": "npm --workspace @giao/desktop run test",
+    "dev:desktop": "npm --workspace @giao/desktop run dev",
+    "build:desktop": "npm --workspace @giao/desktop run build",
+    "release:portable": "node ./scripts/package-portable.mjs",
+    "release:patch": "node ./scripts/package-patch.mjs",
+    "typecheck": "npm --workspace @giao/go-bridge run typecheck && npm --workspace @giao/desktop run typecheck"
+  }
+}
